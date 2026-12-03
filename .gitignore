@@ -1,0 +1,26 @@
+# Build products and IDE caches
+.vs/
+build/
+**/Debug/
+**/Release/
+**/x64/
+**/x86/
+**/obj/
+**/bin/
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+*.idb
+*.ilk
+*.tlog
+*.log
+*.i
+*.suo
+*.user
+*.layout
+*.VC.db
+*.VC.opendb
+.DS_Store
+Thumbs.db

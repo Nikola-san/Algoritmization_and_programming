@@ -1,0 +1,35 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003"><ItemGroup>
+<Filter Include="Labs" />
+<Filter Include="Labs\lab_1" />
+<Filter Include="Labs\lab_1_1" />
+<Filter Include="Labs\lab_3" />
+<Filter Include="Labs\lab_4" />
+<Filter Include="Labs\lab2" />
+<Filter Include="learning" />
+<Filter Include="learning\learning_VS" />
+<Filter Include="learning\learning_VS\learning_VS" />
+<Filter Include="Practice" />
+<Filter Include="Practice\21_09_26" />
+</ItemGroup><ItemGroup>
+<ClCompile Include="Labs\lab_1\lab1 (2).c"><Filter>Labs\lab_1</Filter></ClCompile>
+<ClCompile Include="Labs\lab_1\lab1.c"><Filter>Labs\lab_1</Filter></ClCompile>
+<ClCompile Include="Labs\lab_1\lab1_completed.c"><Filter>Labs\lab_1</Filter></ClCompile>
+<ClCompile Include="Labs\lab_1_1\main.c"><Filter>Labs\lab_1_1</Filter></ClCompile>
+<ClCompile Include="Labs\lab_3\lab3.c"><Filter>Labs\lab_3</Filter></ClCompile>
+<ClCompile Include="Labs\lab_3\lab3_completed.c"><Filter>Labs\lab_3</Filter></ClCompile>
+<ClCompile Include="Labs\lab_3\lab3_p1_completed.c"><Filter>Labs\lab_3</Filter></ClCompile>
+<ClCompile Include="Labs\lab_4\lab4.c"><Filter>Labs\lab_4</Filter></ClCompile>
+<ClCompile Include="Labs\lab_4\lab4_completed.c"><Filter>Labs\lab_4</Filter></ClCompile>
+<ClCompile Include="Labs\lab2\classroom_fixed.c"><Filter>Labs\lab2</Filter></ClCompile>
+<ClCompile Include="Labs\lab2\lab2.c"><Filter>Labs\lab2</Filter></ClCompile>
+<ClCompile Include="Labs\lab2\lab2_1to4_fixed.c"><Filter>Labs\lab2</Filter></ClCompile>
+<ClCompile Include="Labs\lab2\lab2_5to8.c"><Filter>Labs\lab2</Filter></ClCompile>
+<ClCompile Include="Labs\lab2\lab2_classroom2.c"><Filter>Labs\lab2</Filter></ClCompile>
+<ClCompile Include="learning\learning_VS\learning_VS\main.c"><Filter>learning\learning_VS\learning_VS</Filter></ClCompile>
+<ClCompile Include="learning\learning_VS\learning_VS\new_f.c"><Filter>learning\learning_VS\learning_VS</Filter></ClCompile>
+<ClCompile Include="Practice\21_09_26\main.c"><Filter>Practice\21_09_26</Filter></ClCompile>
+<ClCompile Include="Practice\lab1_classroom2.c"><Filter>Practice</Filter></ClCompile>
+<ClCompile Include="Practice\Practice_1"><Filter>Practice</Filter></ClCompile>
+<ClInclude Include="Labs\lab2\first.h"><Filter>Labs\lab2</Filter></ClInclude>
+<ClInclude Include="Labs\lab2\second.h"><Filter>Labs\lab2</Filter></ClInclude>
+</ItemGroup></Project>

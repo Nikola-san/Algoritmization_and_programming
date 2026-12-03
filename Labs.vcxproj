@@ -1,0 +1,663 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug-Labs_lab_1_lab1_2_|x64">
+      <Configuration>Debug-Labs_lab_1_lab1_2_</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_1_lab1_2_|Win32">
+      <Configuration>Debug-Labs_lab_1_lab1_2_</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_1_lab1_2_|x64">
+      <Configuration>Release-Labs_lab_1_lab1_2_</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_1_lab1_2_|Win32">
+      <Configuration>Release-Labs_lab_1_lab1_2_</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_1_lab1|x64">
+      <Configuration>Debug-Labs_lab_1_lab1</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_1_lab1|Win32">
+      <Configuration>Debug-Labs_lab_1_lab1</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_1_lab1|x64">
+      <Configuration>Release-Labs_lab_1_lab1</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_1_lab1|Win32">
+      <Configuration>Release-Labs_lab_1_lab1</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_1_lab1_completed|x64">
+      <Configuration>Debug-Labs_lab_1_lab1_completed</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_1_lab1_completed|Win32">
+      <Configuration>Debug-Labs_lab_1_lab1_completed</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_1_lab1_completed|x64">
+      <Configuration>Release-Labs_lab_1_lab1_completed</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_1_lab1_completed|Win32">
+      <Configuration>Release-Labs_lab_1_lab1_completed</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_1_1_main|x64">
+      <Configuration>Debug-Labs_lab_1_1_main</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_1_1_main|Win32">
+      <Configuration>Debug-Labs_lab_1_1_main</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_1_1_main|x64">
+      <Configuration>Release-Labs_lab_1_1_main</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_1_1_main|Win32">
+      <Configuration>Release-Labs_lab_1_1_main</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_3_lab3|x64">
+      <Configuration>Debug-Labs_lab_3_lab3</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_3_lab3|Win32">
+      <Configuration>Debug-Labs_lab_3_lab3</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_3_lab3|x64">
+      <Configuration>Release-Labs_lab_3_lab3</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_3_lab3|Win32">
+      <Configuration>Release-Labs_lab_3_lab3</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_3_lab3_completed|x64">
+      <Configuration>Debug-Labs_lab_3_lab3_completed</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_3_lab3_completed|Win32">
+      <Configuration>Debug-Labs_lab_3_lab3_completed</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_3_lab3_completed|x64">
+      <Configuration>Release-Labs_lab_3_lab3_completed</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_3_lab3_completed|Win32">
+      <Configuration>Release-Labs_lab_3_lab3_completed</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_3_lab3_p1_completed|x64">
+      <Configuration>Debug-Labs_lab_3_lab3_p1_completed</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_3_lab3_p1_completed|Win32">
+      <Configuration>Debug-Labs_lab_3_lab3_p1_completed</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_3_lab3_p1_completed|x64">
+      <Configuration>Release-Labs_lab_3_lab3_p1_completed</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_3_lab3_p1_completed|Win32">
+      <Configuration>Release-Labs_lab_3_lab3_p1_completed</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_4_lab4|x64">
+      <Configuration>Debug-Labs_lab_4_lab4</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_4_lab4|Win32">
+      <Configuration>Debug-Labs_lab_4_lab4</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_4_lab4|x64">
+      <Configuration>Release-Labs_lab_4_lab4</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_4_lab4|Win32">
+      <Configuration>Release-Labs_lab_4_lab4</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_4_lab4_completed|x64">
+      <Configuration>Debug-Labs_lab_4_lab4_completed</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab_4_lab4_completed|Win32">
+      <Configuration>Debug-Labs_lab_4_lab4_completed</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_4_lab4_completed|x64">
+      <Configuration>Release-Labs_lab_4_lab4_completed</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab_4_lab4_completed|Win32">
+      <Configuration>Release-Labs_lab_4_lab4_completed</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab2_classroom_fixed|x64">
+      <Configuration>Debug-Labs_lab2_classroom_fixed</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab2_classroom_fixed|Win32">
+      <Configuration>Debug-Labs_lab2_classroom_fixed</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab2_classroom_fixed|x64">
+      <Configuration>Release-Labs_lab2_classroom_fixed</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab2_classroom_fixed|Win32">
+      <Configuration>Release-Labs_lab2_classroom_fixed</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab2_lab2|x64">
+      <Configuration>Debug-Labs_lab2_lab2</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab2_lab2|Win32">
+      <Configuration>Debug-Labs_lab2_lab2</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab2_lab2|x64">
+      <Configuration>Release-Labs_lab2_lab2</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab2_lab2|Win32">
+      <Configuration>Release-Labs_lab2_lab2</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab2_lab2_1to4_fixed|x64">
+      <Configuration>Debug-Labs_lab2_lab2_1to4_fixed</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab2_lab2_1to4_fixed|Win32">
+      <Configuration>Debug-Labs_lab2_lab2_1to4_fixed</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab2_lab2_1to4_fixed|x64">
+      <Configuration>Release-Labs_lab2_lab2_1to4_fixed</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab2_lab2_1to4_fixed|Win32">
+      <Configuration>Release-Labs_lab2_lab2_1to4_fixed</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab2_lab2_5to8|x64">
+      <Configuration>Debug-Labs_lab2_lab2_5to8</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab2_lab2_5to8|Win32">
+      <Configuration>Debug-Labs_lab2_lab2_5to8</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab2_lab2_5to8|x64">
+      <Configuration>Release-Labs_lab2_lab2_5to8</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab2_lab2_5to8|Win32">
+      <Configuration>Release-Labs_lab2_lab2_5to8</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab2_lab2_classroom2|x64">
+      <Configuration>Debug-Labs_lab2_lab2_classroom2</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Labs_lab2_lab2_classroom2|Win32">
+      <Configuration>Debug-Labs_lab2_lab2_classroom2</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab2_lab2_classroom2|x64">
+      <Configuration>Release-Labs_lab2_lab2_classroom2</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Labs_lab2_lab2_classroom2|Win32">
+      <Configuration>Release-Labs_lab2_lab2_classroom2</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-learning_learning_VS_learning_VS_main|x64">
+      <Configuration>Debug-learning_learning_VS_learning_VS_main</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-learning_learning_VS_learning_VS_main|Win32">
+      <Configuration>Debug-learning_learning_VS_learning_VS_main</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-learning_learning_VS_learning_VS_main|x64">
+      <Configuration>Release-learning_learning_VS_learning_VS_main</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-learning_learning_VS_learning_VS_main|Win32">
+      <Configuration>Release-learning_learning_VS_learning_VS_main</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Practice_21_09_26_main|x64">
+      <Configuration>Debug-Practice_21_09_26_main</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Practice_21_09_26_main|Win32">
+      <Configuration>Debug-Practice_21_09_26_main</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Practice_21_09_26_main|x64">
+      <Configuration>Release-Practice_21_09_26_main</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Practice_21_09_26_main|Win32">
+      <Configuration>Release-Practice_21_09_26_main</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Practice_lab1_classroom2|x64">
+      <Configuration>Debug-Practice_lab1_classroom2</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Practice_lab1_classroom2|Win32">
+      <Configuration>Debug-Practice_lab1_classroom2</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Practice_lab1_classroom2|x64">
+      <Configuration>Release-Practice_lab1_classroom2</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Practice_lab1_classroom2|Win32">
+      <Configuration>Release-Practice_lab1_classroom2</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Practice_Practice_1|x64">
+      <Configuration>Debug-Practice_Practice_1</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug-Practice_Practice_1|Win32">
+      <Configuration>Debug-Practice_Practice_1</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Practice_Practice_1|x64">
+      <Configuration>Release-Practice_Practice_1</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release-Practice_Practice_1|Win32">
+      <Configuration>Release-Practice_Practice_1</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <ProjectGuid>{A0819013-7466-E9A1-141F-B54F267328D1}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Practice_Practice_1'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Practice\Practice_1</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Practice_Practice_1'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Practice\Practice_1</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Practice_lab1_classroom2'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Practice\lab1_classroom2.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Practice_lab1_classroom2'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Practice\lab1_classroom2.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Practice_21_09_26_main'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Practice\21_09_26\main.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Practice_21_09_26_main'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Practice\21_09_26\main.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-learning_learning_VS_learning_VS_main'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>learning\learning_VS\learning_VS\main.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-learning_learning_VS_learning_VS_main'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>learning\learning_VS\learning_VS\main.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab2_lab2_classroom2'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab2\lab2_classroom2.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab2_lab2_classroom2'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab2\lab2_classroom2.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab2_lab2_5to8'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab2\lab2_5to8.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab2_lab2_5to8'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab2\lab2_5to8.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab2_lab2_1to4_fixed'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab2\lab2_1to4_fixed.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab2_lab2_1to4_fixed'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab2\lab2_1to4_fixed.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab2_lab2'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab2\lab2.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab2_lab2'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab2\lab2.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab2_classroom_fixed'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab2\classroom_fixed.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab2_classroom_fixed'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab2\classroom_fixed.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab_4_lab4_completed'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab_4\lab4_completed.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab_4_lab4_completed'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab_4\lab4_completed.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab_4_lab4'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab_4\lab4.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab_4_lab4'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab_4\lab4.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab_3_lab3_p1_completed'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab_3\lab3_p1_completed.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab_3_lab3_p1_completed'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab_3\lab3_p1_completed.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab_3_lab3_completed'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab_3\lab3_completed.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab_3_lab3_completed'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab_3\lab3_completed.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab_3_lab3'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab_3\lab3.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab_3_lab3'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab_3\lab3.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab_1_1_main'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab_1_1\main.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab_1_1_main'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab_1_1\main.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab_1_lab1_completed'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab_1\lab1_completed.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab_1_lab1_completed'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab_1\lab1_completed.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab_1_lab1'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab_1\lab1.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab_1_lab1'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab_1\lab1.c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Release-Labs_lab_1_lab1_2_'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <StudySource>Labs\lab_1\lab1 (2).c</StudySource>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)'=='Debug-Labs_lab_1_lab1_2_'">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <StudySource>Labs\lab_1\lab1 (2).c</StudySource>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <PropertyGroup Label="StudyPrograms">
+    <ProjectName>Algoritmization_and_programming</ProjectName>
+    <OutDir>$(ProjectDir)build\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(OutDir)obj\</IntDir>
+    <TargetName>program</TargetName>
+    <LocalDebuggerWorkingDirectory>$(ProjectDir)$([System.IO.Path]::GetDirectoryName($(StudySource)))</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="$(Configuration.StartsWith('Debug-'))">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <PreprocessorDefinitions>_DEBUG;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Optimization>Disabled</Optimization>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="$(Configuration.StartsWith('Release-'))">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <PreprocessorDefinitions>NDEBUG;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Optimization>MaxSpeed</Optimization>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Labs\lab_1\lab1 (2).c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab_1\lab1 (2).c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Labs\lab_1\lab1.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab_1\lab1.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Labs\lab_1\lab1_completed.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab_1\lab1_completed.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Labs\lab_1_1\main.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab_1_1\main.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Labs\lab_3\lab3.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab_3\lab3.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Labs\lab_3\lab3_completed.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab_3\lab3_completed.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Labs\lab_3\lab3_p1_completed.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab_3\lab3_p1_completed.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Labs\lab_4\lab4.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab_4\lab4.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Labs\lab_4\lab4_completed.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab_4\lab4_completed.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Labs\lab2\classroom_fixed.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab2\classroom_fixed.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Labs\lab2\lab2.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab2\lab2.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Labs\lab2\lab2_1to4_fixed.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab2\lab2_1to4_fixed.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Labs\lab2\lab2_5to8.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab2\lab2_5to8.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Labs\lab2\lab2_classroom2.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Labs\lab2\lab2_classroom2.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="learning\learning_VS\learning_VS\main.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='learning\learning_VS\learning_VS\main.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="learning\learning_VS\learning_VS\new_f.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='learning\learning_VS\learning_VS\new_f.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Practice\21_09_26\main.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Practice\21_09_26\main.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Practice\lab1_classroom2.c">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Practice\lab1_classroom2.c'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClCompile Include="Practice\Practice_1">
+      <ExcludedFromBuild Condition="'$(StudySource)'!='Practice\Practice_1'">true</ExcludedFromBuild>
+      <CompileAs>CompileAsC</CompileAs>
+    </ClCompile>
+    <ClInclude Include="Labs\lab2\first.h" />
+    <ClInclude Include="Labs\lab2\second.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
